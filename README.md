@@ -1,16 +1,26 @@
-## Hi there 👋
+# Geektonix
 
-<!--
-**Geektonix/Geektonix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+Welcome to the official Geektonix GitHub repository. We are a student-led STEM and robotics team located in Dhaka, Bangladesh.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Official Channels
+
+> **Notice:** Geektonix operates exclusively via **GitHub** and **Instagram**. We do not maintain an official website or any secondary social media channels.
+
+* 📸 **Instagram:** [@geektonix.robotics](1)
+* 💻 **GitHub:** [github.com/Geektonix](https://github.com/Geektonix)
+
+### 🎯 Mission & Technical Scope
+
+* **Continuous Engineering:** Design, build and iterate on autonomous and embedded hardware systems.
+* **Open Knowledge:** Share source code, schematics and build logs with the broader STEM community.
+* **Ecosystem Growth:** Promote robotics, RC technology and hands-on engineering across Bangladesh.
+* **Competitive Execution:** Develop practical and field-ready robotics projects for competition and real-world deployment.
+
+### 📩 Contact & Collaborations
+
+For inquiries, collaborations, or project discussions:
+* ✉️ **Email:** [geektonix@proton.me](mailto:Geektonix@proton.me)
+* 💬 **Direct Message:** [@geektonix](1)
+
+<img width="2000" height="2000" alt="Main" src="https://github.com/user-attachments/assets/b10e4dda-db0a-4256-af2f-8d2313de3f1a" />
