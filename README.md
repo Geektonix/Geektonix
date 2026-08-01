@@ -5,9 +5,9 @@ Welcome to the official Geektonix GitHub repository. We are a student-led STEM a
 
 ### 📌 Official Channels
 
-> **Notice:** Geektonix operates exclusively via **GitHub** and **Instagram**. We do not maintain an official website or any secondary social media channels.
+> **Notice:** Geektonix operates exclusively via **GitHub**, **Instagram**, **Outlook** and **Proton mail**. We do not maintain an official website or any secondary communication channels.
 
-* 📸 **Instagram:** [@geektonix.robotics](1)
+* 📸 **Instagram:** [@geektonix.robotics](https://www.instagram.com/geektonix/)
 * 💻 **GitHub:** [github.com/Geektonix](https://github.com/Geektonix)
 
 ### 🎯 Mission & Technical Scope
@@ -20,7 +20,8 @@ Welcome to the official Geektonix GitHub repository. We are a student-led STEM a
 ### 📩 Contact & Collaborations
 
 For inquiries, collaborations, or project discussions:
-* ✉️ **Email:** [geektonix@proton.me](mailto:Geektonix@proton.me)
-* 💬 **Direct Message:** [@geektonix](1)
+* ✉️ **Primary Email:** [geektonix@proton.me](mailto:Geektonix@proton.me)
+* ✉️ **Secondary Email:** [geektonix@hotmail.com](mailto:Geektonix@hotmail.com)
+* 💬 **Direct Message:** [@geektonix](https://www.instagram.com/geektonix/)
 
 <img width="2000" height="2000" alt="Main" src="https://github.com/user-attachments/assets/b10e4dda-db0a-4256-af2f-8d2313de3f1a" />
