@@ -5,7 +5,7 @@
 
 ### Official Channels
 
-> **Notice:** Geektonix operates exclusively via **GitHub**, **Instagram**, **Outlook** and **Proton mail**. We do not maintain an official website or any secondary communication channels.
+> **Notice:** Geektonix operates exclusively via **GitHub**, **Instagram**, **Outlook** and **Proton mail**. We do maintain an [official website](https://about.geektonix.workers.dev/).
 
 *  **Instagram:** [@geektonix.robotics](https://www.instagram.com/geektonix/)
 *  **GitHub:** [github.com/Geektonix(You are here right now!)](https://github.com/Geektonix)
