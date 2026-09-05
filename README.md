@@ -1,20 +1,16 @@
 # Geektonix
 
 
-**Just a robotics company. Check out our socials if you want.** *Geektonix is a non-profit* 
+**Just a robotics team. Check out our socials. We also have a shop, which you can check out in our website.**
 
-### Official Channels
+### Official Communications
 
 > **Notice:** Geektonix operates exclusively via **GitHub**, **Instagram**, **Outlook** and **Proton mail**. We do maintain an [official website](https://about.geektonix.workers.dev/).
 
 *  **Instagram:** [@geektonix.robotics](https://www.instagram.com/geektonix/)
 *  **GitHub:** [github.com/Geektonix(You are here right now!)](https://github.com/Geektonix)
-
-### Scope
-
-* **Goal**: Our goal is to simply make project and release them open source so other robotics enthusiasts can take inspiration from our projects or recreate it themselves. 
-
-### Contact & Collaborations
+ 
+### Contacts
 
 For inquiries, collaborations or help, feel free to contact us here:
 * **Primary Email:** [geektonix@proton.me](mailto:Geektonix@proton.me)
